@@ -1,5 +1,3 @@
-## Código Automação SAP ECC criação de nota desmob
-
 import re
 import subprocess
 import time
